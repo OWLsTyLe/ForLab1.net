@@ -1,0 +1,14 @@
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/bin/Debug/net10.0/ForLAb1
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/bin/Debug/net10.0/ForLAb1.deps.json
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/bin/Debug/net10.0/ForLAb1.runtimeconfig.json
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/bin/Debug/net10.0/ForLAb1.dll
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/bin/Debug/net10.0/ForLAb1.pdb
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/ForLAb1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/ForLAb1.AssemblyInfoInputs.cache
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/ForLAb1.AssemblyInfo.cs
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/ForLAb1.csproj.CoreCompileInputs.cache
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/ForLAb1.dll
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/refint/ForLAb1.dll
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/ForLAb1.pdb
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/ForLAb1.genruntimeconfig.cache
+/Users/makson/RiderProjects/ForLAb1/ForLAb1/obj/Debug/net10.0/ref/ForLAb1.dll
